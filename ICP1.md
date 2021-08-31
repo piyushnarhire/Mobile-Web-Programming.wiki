@@ -16,7 +16,7 @@ I already had below GitHub account so I created new folders as shown below and c
 
 3.Take screenshots of a repository creation and put them in the documentation folder in the local repository and sync it to the remote repository.
 
-Below is the screenshot for repository creation.
+Below is the screenshot for sync.
 
 ![](https://github.com/piyushnarhire/Mobile-Web-Programming/blob/main/2021Fall-Web/Web_Lesson1/Documentation/3.png)
 
