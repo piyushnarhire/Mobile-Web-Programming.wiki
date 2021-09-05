@@ -1,8 +1,8 @@
-Welcome to the In Class Programming 2:
+**Welcome to the In Class Programming 2:**
 
-Objective: To learn about basic HTML and CSS and create one simple HTML page and modify it using CSS. 
+**Objective:** To learn about basic HTML and CSS and create one simple HTML page and modify it using CSS. 
 
-TASK 1.
+**TASK 1.**
 
 1.Create an HTML document named "index.html".
 2.The page should contain 
@@ -27,7 +27,7 @@ I have created a HTML page regarding American muscle cars and below are the scre
 ![](https://github.com/piyushnarhire/Mobile-Web-Programming/blob/main/2021Fall-Web/Web_Lesson2/Documentation/3.png)
 
 
-TASK 2.
+**TASK 2.**
 
 1.Download the Source Code and run the starter code given in the 'Inclass' folder with WebStorm
 2.As shown in ImageI, add the notifications icon and your image in the corner of the page and the recently opened tabs below the search bars of Google.
@@ -44,7 +44,7 @@ This is how the google page looks after adding the above things to the HTML page
 
 ![](https://github.com/piyushnarhire/Mobile-Web-Programming/blob/main/2021Fall-Web/Web_Lesson2/Documentation/7.png)
 
-TASK 3.
+**TASK 3.**
 
 3.As shown in the Image II, create a 'cube-shaped color grid' using HTML <div>, <span> elements and CSS elements
   •Each color grid should be 70 × 70
@@ -61,6 +61,6 @@ This is how the color grid looks on the webpage now.
 
 ![](https://github.com/piyushnarhire/Mobile-Web-Programming/blob/main/2021Fall-Web/Web_Lesson2/Documentation/10.png)
 
-Video link: 
+**Video link: **
 
-Conclusion: I learnt about basics of HTML and CSS and how to create simple HTML pages and modify them using CSS from scratch.
+**Conclusion:** I learnt about basics of HTML and CSS and how to create simple HTML pages and modify them using CSS from scratch.
