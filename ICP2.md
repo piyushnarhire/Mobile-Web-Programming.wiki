@@ -44,6 +44,8 @@ This is how the google page looks after adding the above things to the HTML page
 
 ![](https://github.com/piyushnarhire/Mobile-Web-Programming/blob/main/2021Fall-Web/Web_Lesson2/Documentation/7.png)
 
+TASK 3.
+
 3.As shown in the Image II, create a 'cube-shaped color grid' using HTML <div>, <span> elements and CSS elements
   •Each color grid should be 70 × 70
   •The cube should be center-aligned
