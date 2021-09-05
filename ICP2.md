@@ -7,7 +7,9 @@ TASK 1.
 1.Create an HTML document named "index.html".
 2.The page should contain 
   •paragraphs
+
   •Headings
+
   •unordered list
   •ordered list
   •at least two div & span elements
