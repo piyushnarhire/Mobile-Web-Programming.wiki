@@ -61,6 +61,6 @@ This is how the color grid looks on the webpage now.
 
 ![](https://github.com/piyushnarhire/Mobile-Web-Programming/blob/main/2021Fall-Web/Web_Lesson2/Documentation/10.png)
 
-**Video link: **
+**Video link:** [Web_Lesson2](https://youtu.be/4qinrfpIgVY)
 
 **Conclusion:** I learnt about basics of HTML and CSS and how to create simple HTML pages and modify them using CSS from scratch.
