@@ -30,6 +30,6 @@ Following screenshots shows how actually UI looks and also shows the results for
 
 ![](https://github.com/piyushnarhire/Mobile-Web-Programming/blob/main/2021Fall-Web/Web_Lesson6/Documentation/8.png)
 
-Video link:
+Video link: [WebLesson6](https://youtu.be/0iMyMGcJYzQ)
 
 Conclusion: I learnt about routers, services, HTTP, and RESTful APIs in Angular like Foursquare API and EDAMAM API.
