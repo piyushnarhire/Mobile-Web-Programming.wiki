@@ -1,4 +1,10 @@
+Name: Piyush Kiran Narhire
+
+Student ID: 16304190
+
 Welcome to the In Class Programming 4:
+
+Source and wiki link: https://github.com/UMKC-APL-WebMobileProgramming/ICP4-piyushnarhire
 
 Objective: To briefly look into object-oriented JavaScript along with jQuery and also to learn how to access APIs using jQuery.
 
